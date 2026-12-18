@@ -28,7 +28,7 @@ Learning projects, experiments and tools that members create and share openly. E
 
 ## Join us
 
-Hakademia is open to developers who want to build seriously,, with others:
+Hakademia is open to developers who want to build seriously, with others:
 
 - **Core Team** — builds and maintains hak.
 - **Ecosystem Team** — builds plugins, integrations and tools around hak.
