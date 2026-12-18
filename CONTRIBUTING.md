@@ -5,7 +5,7 @@
 
 Thank you for your interest in contributing to Hakademia!
 
-Hakademia is a developer-focused organization dedicated to coding competitions, developer tools, open-source projects, and collaborative innovation.
+Hakademia is a collective of developers building together in the age of AI. We build **hak**, our flagship product (a self-hosted control layer for teams that code with AI), the plugins and integrations around it, and open-source projects created by our members.
 
 We welcome contributions from developers of all experience levels.
 
@@ -15,10 +15,10 @@ You can contribute by:
 
 - Developing features and fixing bugs .
 - Improving documentation and examples.
-- Creating plugins, SDKs, and integrations.
+- Creating plugins and integrations for the hak ecosystem.
 - Reporting bugs and suggesting improvements.
 - Reviewing code and helping other contributors.
-- Participating in hackathons and coding competitions.
+- Participating in hackathons and collective builds.
 - Building new community projects.
 
 ## 2. Our Project Structure
@@ -27,13 +27,13 @@ Hakademia operates through three development circles.
 
 ### Core Team
 
-Responsible for the core platform, infrastructure, architecture, and security.
+Builds and maintains hak, Hakademia's flagship product: its architecture, infrastructure, and security.
 
-Core repositories may be private and require explicit authorization.
+hak is proprietary. Core repositories are private and require explicit authorization. Members join the Core Team by invitation, based on their contributions to Ecosystem and Community projects.
 
 ### Ecosystem Team
 
-Develops plugins, SDKs, integrations, and supporting tools.
+Develops plugins, integrations, and supporting tools around hak, through its public extension points.
 
 Ecosystem repositories may be public or private, depending on project requirements and organization permissions.
 
@@ -67,10 +67,10 @@ If you have write access, create a dedicated branch in the repository.
 Use descriptive branch names:
 
 ```text
-feature/add-leaderboard
+feature/add-task-filter
 fix/authentication-error
 docs/update-api-guide
-refactor/competition-engine
+refactor/review-pipeline
 test/add-unit-tests
 ```
 
@@ -90,10 +90,10 @@ Avoid committing directly to protected branches such as `main`.
 We recommend Conventional Commits:
 
 ```text
-feat: add competition leaderboard
+feat: add task filter
 fix: resolve login validation issue
 docs: update installation instructions
-refactor: simplify tournament service
+refactor: simplify review pipeline
 test: add authentication tests
 chore: update dependencies
 ```
@@ -203,6 +203,6 @@ Maintainers and contributors should respect repository ownership, access control
 
 ---
 
-**Hakademia — Build. Compete. Create.**
+**Hakademia — Build together. Keep control.**
 
 *Respect the people. Recognize the work. Build together.*

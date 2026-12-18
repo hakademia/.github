@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-Hakademia builds developer tools, coding competitions, plugins, SDKs, and community-led open-source projects. This document explains how projects are governed, how access is granted, how decisions are made, and how contributors receive recognition.
+Hakademia is a collective of developers building together in the age of AI. It builds hak, its proprietary flagship product, an ecosystem of plugins around hak, and community-led open-source projects. This document explains how projects are governed, how access is granted, how decisions are made, and how contributors receive recognition.
 
 Our principles are transparency, least-privilege access, creator recognition, constructive collaboration, and responsible stewardship.
 
@@ -16,15 +16,19 @@ Membership is assigned by organization owners. A GitHub Team identifies responsi
 
 ### Circle 1 — Core Team
 
-Core Team members develop and maintain Hakademia's core platform, architecture, and infrastructure. Access to private Core repositories is granted only as required for their work. Core membership does not automatically confer the GitHub Organization Owner role or administrative access to every repository.
+Core Team members develop and maintain hak, Hakademia's flagship product, including its architecture and infrastructure. Access to private Core repositories is granted only as required for their work. Core membership does not automatically confer the GitHub Organization Owner role or administrative access to every repository.
 
 ### Circle 2 — Ecosystem Team
 
-Ecosystem members build plugins, SDKs, integrations, documentation, and supporting tools. They do not receive access to private Core repositories by default. Public repositories may be created under the organization's current member permissions. Private Ecosystem repositories require owner approval and creation through an authorized process, followed by explicit team or individual access grants.
+Ecosystem members build plugins, integrations, documentation, and supporting tools around hak, using its public extension points. They do not receive access to private Core repositories by default. Public repositories may be created under the organization's current member permissions. Private Ecosystem repositories require owner approval and creation through an authorized process, followed by explicit team or individual access grants.
 
 ### Circle 3 — Community Team
 
 Community members create public projects, hackathon entries, experiments, and educational resources. They may create public repositories when enabled by the organization's settings. They do not receive access to private Core or Ecosystem repositories by default. All community projects must follow the documentation, attribution, and conduct requirements below.
+
+### Moving between circles
+
+Members usually start in the Community Team. Organization owners may invite members to the Ecosystem or Core Team based on the quality and consistency of their contributions, their reliability, and the needs of the product. Joining the Core Team requires accepting the contribution terms for proprietary products described in section 5.
 
 ### External collaborators
 
@@ -57,6 +61,14 @@ Recognition does not, by itself, grant exclusive ownership, administrative contr
 Every public project must have an appropriate license chosen by the authorized rights holders. Hakademia may recommend standard open-source licenses, but a default template license does not override contributors' rights. Private projects must have clear internal terms before code is shared beyond the authorized team.
 
 Contributors must submit work they are authorized to contribute and must respect third-party licenses, trademarks, privacy, and other rights. Any copyright assignment or contributor license agreement must be separately disclosed and accepted; it is not created by this governance document.
+
+### Proprietary products
+
+hak and its private Core repositories are proprietary to Hakademia. Before contributing to them, a member must accept a separate written contributor agreement that states who owns the contributed work and how the contributor is recognized. Contributors to proprietary products are credited in the product's `AUTHORS.md`.
+
+### Open-source projects
+
+Community and Ecosystem projects remain open source under the license chosen by their creators. Hosting them in the organization does not make them part of a proprietary product.
 
 ## 6. Project standards
 
