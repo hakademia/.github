@@ -2,41 +2,40 @@
 
 # Hakademia
 
-**Build. Compete. Create.**
+**Developers building together, in the age of AI.**
 
-Hakademia is a developer-focused organization building tools, coding competitions, and an open-source ecosystem where developers can learn, experiment, collaborate, and create.
+Hakademia is a collective of developers working in AI, cybersecurity, backend, tooling and more. We build products, plugins and open-source projects together, and we use them ourselves.
 
-We believe great ideas deserve the opportunity to grow, and the people behind them deserve recognition.
+AI has made writing code cheap. Building something *together* — coherent, understood and secure — has never been harder. That is the problem we work on, and the way we work.
 
-## What We Do
+## What we build
 
-### Coding Competitions
-We build experiences where developers can challenge themselves, compete with others, and improve their problem-solving skills.
+### hak — our flagship product
+hak is a self-hosted control layer for teams that code with AI. It keeps every change faithful to the tech lead's intent:
 
-### Developer Ecosystem
-We develop plugins, SDKs, integrations, and tools that extend the Hakademia platform and empower developers to build new experiences.
+- **A task is a contract.** Each task has verifiable acceptance criteria, the files it may touch and a diff budget.
+- **The AI gets the right context.** Claude Code, Cursor and other assistants receive exactly what the task needs, through MCP.
+- **Review runs in layers.** Deterministic checks come first, then a targeted AI review, then a human who reads a summary and a diff sorted by risk.
+- **Understanding is required.** Nobody merges code they cannot explain.
 
-### Open Source & Community
-We support community-driven projects, hackathons, and experiments. Members can build and share their work under Hakademia while receiving recognition for their contributions.
+hak is proprietary and in active development. Hakademia uses it internally to coordinate its own work.
 
-## Our Community
+### The hak ecosystem
+Plugins, integrations and tools built around hak by Hakademia members: new checks, security scanners, AI providers, editor integrations and more.
 
-Hakademia is organized around three circles:
+### Open-source projects
+Learning projects, experiments and tools that members create and share openly. Each one credits its original creator.
 
-- **Core Team** — Building and maintaining the foundation of Hakademia.
-- **Ecosystem Team** — Developing plugins, SDKs, integrations, and supporting tools.
-- **Community Team** — Creating public projects, participating in hackathons, and contributing to open source.
+## Join us
 
-We also welcome external contributors who want to collaborate on individual projects.
+Hakademia is open to developers who want to build seriously, with others:
 
-## Recognition Matters
+- **Core Team** — builds and maintains hak.
+- **Ecosystem Team** — builds plugins, integrations and tools around hak.
+- **Community Team** — creates open-source projects, experiments and hackathon entries.
 
-Every project has a story, and every contributor matters.
+Every project has a story, and every contributor is recognized for their work.
 
-We recognize original creators, maintainers, and contributors for the work they bring to Hakademia.
+Want to join, or try hak with your team? Write to **officiel@hakademia.dev**.
 
-## Get Involved
-
-Explore our public repositories, contribute to existing projects, or start building something new with the community.
-
-**Hakademia — Built by developers, for developers.**
+**Hakademia — build together, keep control.**

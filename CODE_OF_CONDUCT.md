@@ -8,7 +8,7 @@
 
 ## 1. Our Commitment
 
-Hakademia is committed to providing a welcoming, inclusive, respectful, and collaborative environment where developers can learn, build, compete, and create.
+Hakademia is committed to providing a welcoming, inclusive, respectful, and collaborative environment where developers can learn, build, and create together.
 
 We believe that everyone deserves an opportunity to contribute, regardless of their experience, background, identity, nationality, gender, religion, or technical ability.
 
@@ -16,7 +16,7 @@ Our community is built on three principles:
 
 - **Respect people.** Treat every individual with dignity and professionalism.
 - **Recognize contributions.** Give appropriate credit to creators, maintainers, and contributors.
-- **Build together.** Encourage collaboration, knowledge sharing, and constructive competition.
+- **Build together.** Encourage collaboration, knowledge sharing, and constructive review.
 
 This Code of Conduct applies to all official Hakademia projects, repositories, events, communication channels, and community activities.
 
@@ -31,7 +31,7 @@ All participants are expected to:
 - Recognize original creators and contributors.
 - Respect repository permissions, licenses, and intellectual property rights.
 - Protect confidential information and private repositories.
-- Follow the rules of coding competitions and hackathons.
+- Follow the rules of hackathons and collective builds.
 - Report serious misconduct or security concerns through appropriate channels.
 - Represent Hakademia responsibly when participating in official activities.
 
@@ -47,7 +47,7 @@ The following behaviors are prohibited:
 - Unauthorized access to private repositories, infrastructure, or accounts.
 - Sharing confidential code, credentials, tokens, or internal information without authorization.
 - Deliberately damaging repositories, systems, or development workflows.
-- Cheating, manipulating results, or violating competition rules.
+- Cheating, manipulating results, or violating hackathon rules.
 - Abusing organizational privileges or resources.
 - Retaliating against individuals who report misconduct in good faith.
 
@@ -59,13 +59,13 @@ Hakademia operates through three membership circles and external collaboration.
 
 ### Core Team
 
-Members responsible for developing and maintaining Hakademia's core platform, architecture, security, and infrastructure.
+Members responsible for developing and maintaining hak, Hakademia's flagship product, including its architecture, security, and infrastructure.
 
 Core members must protect confidential information, follow security policies, and exercise their privileges responsibly.
 
 ### Ecosystem Team
 
-Members developing plugins, SDKs, integrations, documentation, and supporting tools.
+Members developing plugins, integrations, documentation, and supporting tools around hak.
 
 Ecosystem members must respect the separation between ecosystem projects and private core repositories.
 
@@ -114,17 +114,17 @@ Participants should:
 
 Maintainers are expected to apply contribution rules fairly and consistently.
 
-## 7. Competitions and Hackathons
+## 7. Hackathons and Collective Builds
 
-Hakademia supports competitive programming, developer challenges, and hackathons.
+Hakademia organizes hackathons and collective builds where members create projects together.
 
 All participants must:
 
-- Follow the official rules of each competition.
+- Follow the official rules of each event.
 - Respect other participants and organizers.
 - Submit original work or properly attribute permitted external resources.
 - Avoid unauthorized collaboration, cheating, and manipulation.
-- Respect competition deadlines and evaluation procedures.
+- Respect event deadlines and evaluation procedures.
 
 Organizers must act fairly, disclose relevant conflicts of interest, and apply published rules consistently.
 
@@ -222,7 +222,7 @@ This Code of Conduct applies to:
 
 - Official Hakademia GitHub repositories.
 - Organization-managed communication channels.
-- Official coding competitions and hackathons.
+- Official hackathons and collective builds.
 - Community events and collaborative projects.
 - Other activities where individuals are formally representing Hakademia.
 
@@ -240,6 +240,6 @@ Changes become effective once approved and published by authorized organization 
 
 ---
 
-**Hakademia — Build. Compete. Create.**
+**Hakademia — Build together. Keep control.**
 
 *Respect the people. Recognize the work. Build together.*

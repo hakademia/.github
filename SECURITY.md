@@ -17,8 +17,8 @@ We encourage responsible vulnerability reporting and coordinated disclosure.
 
 This policy applies to repositories and services officially maintained by Hakademia, including:
 
-- Hakademia Core Platform and infrastructure.
-- Official plugins, SDKs, and integrations.
+- hak, Hakademia's flagship product, and its infrastructure.
+- Official hak plugins and integrations.
 - Official developer tools and services.
 - Community repositories hosted within the organization.
 
@@ -144,6 +144,6 @@ Material updates should be documented and approved by authorized organization ad
 
 ---
 
-**Hakademia — Build. Compete. Create.**
+**Hakademia — Build together. Keep control.**
 
 *Security is a shared responsibility.*
