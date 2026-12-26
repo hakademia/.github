@@ -1,7 +1,6 @@
 # Hakademia Security Policy
 
 **Version:** 1.0  
-**Status:** Proposed  
 **Organization:** Hakademia  
 **Security Contact:** security@hakademia.dev
 

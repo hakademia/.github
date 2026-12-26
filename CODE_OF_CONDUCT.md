@@ -1,7 +1,6 @@
 # Hakademia Code of Conduct
 
 **Version:** 1.0  
-**Status:** Proposed  
 **Organization:** Hakademia  
 **Contact:** conduct@hakademia.dev  
 **Applies to:** All members, maintainers, contributors, collaborators, and community participants.
