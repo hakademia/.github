@@ -1,6 +1,5 @@
 # Hakademia Governance
 
-**Status:** Proposed policy — effective upon approval by Hakademia's organization owners  
 **Version:** 1.0  
 **Maintained by:** Hakademia Core Team
 

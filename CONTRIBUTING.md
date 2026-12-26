@@ -1,7 +1,6 @@
 # Contributing to Hakademia
 
 **Version:** 1.0  
-**Status:** Proposed
 
 Thank you for your interest in contributing to Hakademia!
 
