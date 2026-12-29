@@ -14,7 +14,7 @@ AI has made writing code cheap. Building something *together* — coherent, unde
 hak is a self-hosted control layer for teams that code with AI. It keeps every change faithful to the tech lead's intent:
 
 - **A task is a contract.** Each task has verifiable acceptance criteria, the files it may touch and a diff budget.
-- **The AI gets the right context.** Claude Code, Cursor and other assistants receive exactly what the task needs, through MCP.
+- **The AI gets the right context.** Your coding assistant receives exactly what the task needs, through MCP.
 - **Review runs in layers.** Deterministic checks come first, then a targeted AI review, then a human who reads a summary and a diff sorted by risk.
 - **Understanding is required.** Nobody merges code they cannot explain.
 
